@@ -28,10 +28,10 @@
   <link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/inter-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=920356fe95">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=0cb6ccf9a9">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ContactPage", "@id": "https://unitedwestandbooks.com/contact/#webpage", "url": "https://unitedwestandbooks.com/contact/", "name": "Contact Us About Books & Previews | United We Stand Books", "description": "Contact United We Stand Books with questions about our books, free preview chapters or our clean-content standards. We’d love to hear from readers.", "inLanguage": "en", "isPartOf": {"@id": "https://unitedwestandbooks.com/#website"}, "publisher": {"@id": "https://unitedwestandbooks.com/#organization"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://unitedwestandbooks.com/"}, {"@type": "ListItem", "position": 2, "name": "Contact Us", "item": "https://unitedwestandbooks.com/contact/"}]}</script>
-  <script src="/assets/js/app.js?v=539499dade" defer></script>
+  <script src="/assets/js/app.js?v=78b03962f3" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -115,6 +115,7 @@
           <select id="c-topic" name="topic">
             <option value="General question">General question</option>
             <option value="notify">Notify me when a book is available</option>
+            <option value="Clean-Content Review">Clean-Content Review (for authors)</option>
             <option value="Report a content concern">Report a content concern</option>
             <option value="Book page or purchase link issue">Book page or purchase link issue</option>
           </select></div>
@@ -129,12 +130,24 @@
           <p class="hint" id="c-phone-hint">Add your number if you&rsquo;d like a text when it&rsquo;s available.</p><p class="field-error" id="c-phone-err" hidden></p></div>
         <div class="field check-field" data-mode-show="notify" hidden><label class="check"><input id="c-sms" name="sms_consent" type="checkbox" value="yes" aria-describedby="c-sms-err"><span>Yes, text me about this book&rsquo;s release. Message and data rates may apply. Reply STOP to opt out.</span></label><p class="field-error" id="c-sms-err" hidden></p></div>
         <div class="field" data-mode-show="message"><label for="c-msg">Message</label><textarea id="c-msg" name="message" required aria-describedby="c-msg-hint c-msg-err"></textarea>
-          <p class="hint" id="c-msg-hint">If you&rsquo;re reporting a content concern, please include the book title and chapter.</p><p class="field-error" id="c-msg-err" hidden></p></div>
+          <p class="hint" id="c-msg-hint">If you&rsquo;re reporting a content concern, please include the book title and chapter. For a Clean-Content Review, tell us your book&rsquo;s title, genre and approximate word count.</p><p class="field-error" id="c-msg-err" hidden></p></div>
         <div class="hp" aria-hidden="true"><label for="c-web">Leave this field empty</label><input id="c-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
         <div><button class="btn btn-primary btn-lg" type="submit" id="c-submit"><span data-mode-show="message">Send Message</span><span data-mode-show="notify" hidden>Notify Me</span> <svg class="i-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></button></div>
         <p class="form-status" id="form-status" role="status" tabindex="-1" hidden></p>
       </form>
       </div>
+    </div>
+  </div>
+</section>
+<section class="section section-paper cr-contact" id="submit-for-review" aria-labelledby="cr-contact-h">
+  <div class="container narrow">
+    <div class="cr-contact-card">
+      <span class="sb-guide-icon" aria-hidden="true"><svg class="" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span>
+      <div>
+        <h2 id="cr-contact-h">Are You an Author?</h2>
+        <p class="muted">Have your clean-fiction manuscript reviewed against our <a class="text-link" style="min-height:0" href="/clean-book-promise/">Clean-Content Standards</a>. You receive a written report with a pass or revise result.</p>
+      </div>
+      <a class="btn btn-primary" href="/clean-content-review/#submit" data-cta="contact-review">Submit for review <svg class="i-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -153,7 +166,7 @@
         <li><a href="/">Home</a></li><li><a href="/books/">Books</a></li><li><a href="/how-it-works/">How It Works</a></li><li><a href="/why-us/">Why Us</a></li><li><a href="/about/">About</a></li><li><a href="/shelfsignal/">ShelfSignal</a></li>
       </ul></nav>
       <nav aria-labelledby="f-info"><h2 id="f-info">Our Promise</h2><ul>
-        <li><a href="/clean-book-promise/">Clean-Content Promise</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms</a></li>
+        <li><a href="/clean-book-promise/">Clean-Content Promise</a></li><li><a href="/clean-content-review/">Author Review Service</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms</a></li>
       </ul></nav>
     </div>
     <div class="footer-bottom">

@@ -43,6 +43,7 @@ window.UWSB_BOOKS = [
     subtitle: null,
     author: "D’Artagnan",                           // owner decision Oct 10, 2026
     genre: "action",
+    moods: ["inspiring", "emotional", "hopeful", "adventurous", "thought-provoking"], elements: ["family", "underdog", "faith", "courage"], themes: ["war", "violence", "faith"],   // tags: derived only from the official description (see book_tags_draft.md)
     featured: true,                                  // shows in the Home page "Featured" section
 
     /* clean_notes are DRAFT (drafted from the preview chapters; need approval). The hook (hook_status) is verbatim from the official description.
@@ -588,6 +589,7 @@ window.UWSB_BOOKS = [
     author: "D’Artagnan",                           // owner decision Oct 10, 2026
     genre: "thriller",                               // primary genre (badge, labels)
     genres: ["thriller", "action"],                  // owner Oct 10, 2026: Thriller and Action & Adventure (both filters)
+    moods: ["suspenseful", "fast-paced", "thought-provoking"], elements: ["mystery", "celebrity", "marriage", "family", "clear-name"], themes: ["violence", "scandal", "scrutiny"],
     featured: true,
 
     /* Content notes are DRAFT (drafted from the Prologue and cover; need approval). The synopsis is the
@@ -1333,6 +1335,7 @@ window.UWSB_BOOKS = [
     series: null, short_title: null, subtitle: null, tagline: null,
     author: "D’Artagnan",                           // owner decision Oct 10, 2026
     genre: "romance",
+    moods: ["romantic", "funny", "heartwarming", "hopeful"], elements: ["sports", "family", "marriage", "arranged", "faith", "courage", "second-chances"], themes: ["reality-tv", "faith", "scrutiny", "heartbreak"],
     featured: true,
 
     /* Content notes are DRAFT (drafted from the preview chapters; need approval). The hook (hook_status) is verbatim from the official description.
@@ -2129,6 +2132,7 @@ window.UWSB_BOOKS = [
     series: null, short_title: null, subtitle: null, tagline: null,
     author: "D’Artagnan",
     genre: "romance",
+    moods: ["romantic", "emotional", "hopeful", "bittersweet", "thought-provoking"], elements: ["second-chances", "family", "arranged", "celebrity", "courage"], themes: ["depression", "grief", "accident", "reality-tv"],
     featured: false,                                 // no preview chapters yet, so not featured
 
     /* Synopsis = owner's official cover description (approved). The hook (card blurb) is built only
@@ -2181,6 +2185,7 @@ window.UWSB_BOOKS = [
     tagline: "Based on actual events from the Grand Blanc shooting",   // cover subtitle
     author: "D’Artagnan",                           // owner decision Oct 10, 2026
     genre: "historical",                             // owner Oct 10, 2026: Historical Fiction (only)
+    moods: [], elements: ["true-events"], themes: ["violence"], tags_pending: true,   // no official description yet: themes inferred from the title/tagline only; no mood tags
     based_on_true_events: true,                      // shows the "Based on True Events" label
     featured: false,                                 // no preview chapters yet, so not featured
 
@@ -2218,6 +2223,7 @@ window.UWSB_BOOKS = [
     series: null, short_title: null, subtitle: null, tagline: null,
     author: "D’Artagnan",
     genre: "thriller",
+    moods: ["suspenseful", "fast-paced"], elements: ["mystery", "crime"], themes: ["violence", "deception", "crime"],
     featured: false,                                 // no preview chapters yet, so not featured
 
     /* Synopsis = owner's official description (Oct 10, 2026), verbatim (curly apostrophes, em dashes kept).
@@ -2271,6 +2277,7 @@ window.UWSB_BOOKS = [
     series: null, short_title: null, subtitle: null, tagline: null,
     author: "D’Artagnan",
     genre: "romance",
+    moods: ["romantic", "emotional", "heartwarming", "bittersweet"], elements: ["sports", "celebrity", "mystery"], themes: ["scrutiny", "deception"],
     featured: false,                                 // no preview chapters yet, so not featured
 
     /* Synopsis = owner's official description (Oct 10, 2026), verbatim (curly apostrophes; double space
